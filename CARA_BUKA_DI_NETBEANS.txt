@@ -1,0 +1,17 @@
+CARA MEMBUKA PROJECT MAVEN DI NETBEANS
+
+1. Ekstrak file ZIP ini terlebih dahulu.
+2. Buka Apache NetBeans.
+3. Klik File > Open Project (BUKAN Open File).
+4. Pilih folder bernama SistemKendaraan_Maven hasil ekstrak.
+5. Pilih folder yang berisi file pom.xml, lalu klik Open Project.
+6. Tunggu NetBeans memuat project.
+7. Pada panel Projects, buka Source Packages:
+   - sistemkendaraan > Main.java
+   - sistemkendaraan.model > Kendaraan.java, Mobil.java, Motor.java, Pesawat.java
+8. Klik kanan Main.java > Run File.
+
+CATATAN:
+- Project ini memakai Java 17 dan tidak membutuhkan MySQL Connector karena kode sumber yang dikirim hanya contoh class/model.
+- Jika project tidak terdeteksi, pastikan kamu memilih folder SistemKendaraan_Maven yang berisi pom.xml, bukan folder src atau file ZIP.
+- Jika NetBeans meminta JDK, pilih JDK 17 atau lebih baru.
